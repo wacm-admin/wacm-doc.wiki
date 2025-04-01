@@ -14,3 +14,5 @@
 
 ویرایش لحظه‌ای عنوان و مقدار ویژگی‌ها
 
+![افزونه وردپرسی دسته‌بندی‌ویژگی‌ها ووکامرس و دکان](https://files.virgool.io/upload/users/1172655/posts/gqkwx3oxrplw/t0uvbrzp3cw4.png?width=1024)
+
